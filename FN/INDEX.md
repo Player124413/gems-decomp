@@ -1,6 +1,6 @@
 # Sonic Gems Collection (GameCube) native C translations of STF i960 functions
 
-Decompiled from `stf.elf` in Ghidra (2026-10-04, Pinboard #453). Private notes: decompiled Sega code, do not publish.
+Decompiled from `stf.elf` in Ghidra (2026-10-04, Pinboard #453).
 
 Registers: `r0`-`r15`, `g0`-`g15` are the i960 register file (`i960_cpu()`); `i960_ld*`/`i960_st*` go through the bus page table, `ram_rd*`/`ram_wr*` straight to main RAM (byte-swapped), `cop_write`/`cop_read` are the COP FIFOs. A trap entry passes 1 and ends with `i960_ret()` (pops the i960 frame); a native-to-native call passes 0.
 

@@ -1,6 +1,6 @@
 # Sonic Gems Collection (GameCube) TGP/COP command handlers
 
-Decompiled from `stf.elf` in Ghidra (2026-10-04, Pinboard #452/#453). Sega's C rewrite of the Model 2 coprocessor, one function per command, under the firmware's own `Fn_*` names. Private: not for any repo.
+Decompiled from `stf.elf` in Ghidra (2026-10-04, Pinboard #452/#453). Sega's C rewrite of the Model 2 coprocessor, one function per command, under the firmware's own `Fn_*` names.
 
 Command table at `0x8013A68C`, 16 bytes an opcode: {handler, args (words), reply (bytes), name}. Helpers named in Ghidra: `cop_in_float`/`cop_in_word` pop the input FIFO (ring at 0x8018AAC0), `cop_out_float`/`cop_out_word`/`cop_out_u16` push the reply FIFO (0x8018AF00), `bram_rd*`/`bram_wr*` are bufferram (byte-swapped). `cop_stub_NN` is an empty handler. Other callees are in `helpers/`.
 
